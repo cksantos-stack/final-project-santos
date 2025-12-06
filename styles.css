@@ -1,0 +1,351 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+    display: block;
+}
+
+body {
+    line-height: 1;
+}
+
+ol,
+ul {
+    list-style: none;
+}
+
+blockquote,
+q {
+    quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+    content: '';
+    content: none;
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+:root {
+    --alp-blue: #2E4A62;
+    --icy-blue: #A7CBE3;
+    --soft-white: #E8EEF1;
+    --drk-txt: #222222;
+    --lt-txt: #4A4A4A;
+    --heading-font: "Playfair Display", Georgia, serif;
+    --body-font: "Lato", Arial, sans-serif;
+    --white: #FFFFFF;
+    --black: #000000;
+}
+
+.case {
+    width: 1280px;
+    margin: 0 auto;
+}
+
+body {
+    font-family: var(--body-font);
+    color: var(--drk-txt);
+    background: var(--soft-white);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--heading-font);
+    color: var(--alp-blue);
+}
+
+header {
+    text-align: center;
+    padding: 2rem 0;
+}
+
+header h1 a {
+    font-size: 40px;
+    text-decoration: none;
+    color: var(--alp-blue);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 1rem;
+
+}
+
+nav a {
+    color: var(--drk-txt);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 20px;
+    border: 2px solid var(--alp-blue);
+    border-radius: 4px;
+    padding: 0.5rem 1rem;
+    transition: 0.2s ease-in-out;
+}
+
+nav a:hover {
+    background-color: var(--icy-blue);
+    box-shadow: 5px 5px 10px 2px var(--black);
+}
+
+nav a.current {
+    background-color: var(--alp-blue);
+    color: var(--white);
+}
+
+nav a:focus {
+    outline: 3px solid var(--icy-blue);
+    outline-offset: 3px;
+}
+
+.hero {
+    background-image: url("images/swiss-valley.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    margin-bottom: 2rem;
+}
+
+.intro {
+    padding: 2rem 0;
+}
+
+.intro h2 {
+    margin: 5px 0;
+    text-align: center;
+    font-size: 30px;
+}
+
+.intro p {
+    text-align: center;
+    font-size: 20px;
+}
+
+.grid-holder {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    padding: 2rem 0;
+}
+
+.grid-holder h3 {
+    font-size: 30px;
+}
+
+.grid-holder img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.grid-holder p {
+    font-size: 20px;
+}
+
+footer {
+    padding-top: 10px;
+    text-align: center;
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+
+.box {
+    width: 1280px;
+    margin: 0 auto;
+}
+
+.box h2 {
+    font-size: 30px;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+
+.holder {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 1280px;
+    margin: 0 auto;
+    gap: 2rem;
+    align-items: start;
+}
+
+
+.left-area p {
+    margin: 0 auto;
+    text-align: center;
+    font-size: 20px;
+}
+
+.left-area {
+    margin: 0;
+    text-align: center;
+}
+
+.right-area form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.right-area input,
+.right-area textarea {
+    padding: 0.5rem;
+    font-size: 16px;
+    border: 2px solid var(--alp-blue);
+    border-radius: 4px;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+fieldset {
+    border: 2px solid var(--alp-blue);
+    padding: 1rem;
+    border-radius: 4px;
+}
+
+legend {
+    padding: 0 0.5rem;
+    font-weight: bold;
+}
+
+.left-area img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    display: block;
+    margin: 1.5rem auto 0 auto;
+}
+
+input[type="submit"] {
+    color: var(--alp-blue);
+    font-weight: bold;
+    border-radius: 3px;
+    padding: 0.75rem 1.5rem;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    color: var(--alp-blue);
+    background-color: var(--soft-white);
+    border: 3px solid var(--black);
+    border-radius: 3px;
+    box-shadow: 5px 5px 10px 2px var(--black);
+}
